@@ -1,8 +1,8 @@
 # Skyline Rings
 
 [![make.fun bounty](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
-[![rank](https://make.fun/badge/best-flight-game-20261219-1200/gg2025019266-alt/skyline-rings/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
-[![reward](https://make.fun/badge/best-flight-game-20261219-1200/gg2025019266-alt/skyline-rings/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/gg2025019266-alt/skyline-rings-2/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/gg2025019266-alt/skyline-rings-2/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
 
 An original arcade flight game for the desktop browser. One dawn patrol:
 take off from the home strip, thread all **8 glowing rings** over a
