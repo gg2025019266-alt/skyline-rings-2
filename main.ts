@@ -1,4 +1,5 @@
 // Skyline Rings — dossier generator (Node 22, type-stripping compatible).
+// Resubmission build: same game, repository recreated after opening.
 // Reads the game/ tree and screenshots/, validates the package (entry
 // point present, 3-4 real JPEG screenshots with dimensions, no external
 // URLs or network APIs in the game files, LICENSE present), and writes
