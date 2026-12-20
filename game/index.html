@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyline Rings — a tiny flight game</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="view" width="1280" height="800" aria-label="Skyline Rings flight view"></canvas>
+
+  <section id="overlay" class="overlay">
+    <div class="card">
+      <p class="eyebrow">ORIGINAL ARCADE FLIGHT GAME</p>
+      <h1>Skyline Rings</h1>
+      <p class="lede">Take off at dawn, thread all <strong>8 glowing rings</strong> over the valley,
+        then land on the far runway before the clock runs out.</p>
+      <ul class="keys">
+        <li><kbd>W</kbd>/<kbd>S</kbd> throttle up / down</li>
+        <li><kbd>&uarr;</kbd> climb &nbsp;<kbd>&darr;</kbd> descend</li>
+        <li><kbd>A</kbd>/<kbd>D</kbd> or <kbd>&larr;</kbd>/<kbd>&rarr;</kbd> bank &amp; turn</li>
+        <li>Mouse move also banks and pitches</li>
+        <li><kbd>P</kbd> pause &nbsp;<kbd>R</kbd> restart</li>
+      </ul>
+      <button id="startBtn" type="button">Start engine &amp; fly</button>
+      <p class="tip">Rotate (climb) once you pass 30 m/s on the runway. Gentle, slow and straight wins the landing.</p>
+    </div>
+  </section>
+
+  <section id="endOverlay" class="overlay hidden">
+    <div class="card">
+      <p class="eyebrow" id="endEyebrow">FLIGHT COMPLETE</p>
+      <h1 id="endTitle">You landed it!</h1>
+      <p class="lede" id="endText"></p>
+      <div class="scoreGrid" id="scoreGrid"></div>
+      <button id="againBtn" type="button">Fly again (R)</button>
+    </div>
+  </section>
+
+  <div id="toast" class="hidden" role="status"></div>
+</main>
+<script src="src/game.js"></script>
+</body>
+</html>
